@@ -28,6 +28,12 @@ Git has two types of tags, "lightweight tags" and "annotated tags".  Lightweight
 
 In the shell snippet for the platonic ideal pushes both the Emissary tag and the chart tag in one command: `git push origin "v${version}" "chart/v${chart_version}"`.  This is because it is important that *both* tags exist before CI for *either* tag starts; that's just the way the CI scripts are written.  If you push one tag, wait a few seconds, then push the other: you're going to have a bad time.
 
+You can't pick an arbitrary commit from the Git history; the `job-promote-to-passed / build` GitHub Action must have successfully run on whichever commit you tag.
+
+# Prerequisites
+
+The release engineer must have access to push branches and tags to emissary.git.  If anything else is needed, that's a bug.
+
 # Checklist
 
 ## Emissary + chart
