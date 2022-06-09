@@ -7,7 +7,7 @@ The "prep" steps to create the Emissary 1.14 release:
 * edit `charts/ambassador/CHANGELOG.md` (WITH `-rc.N`)
 * edit `charts/ambassador/Chart.yaml` (`version`, `appVersion`, and `ossVersion`, WITH `-rc.N`)
 * edit `charts/ambassador/values.yaml` (`image.ossTag` and `image.aesTag`, WITH `-rc.N`)
-* edit `docs/yaml/versions.yml` (`version`, WITH `-rc.N`)
+* edit `docs/yaml/versions.yml` (`version`, no `-rc.N`)
 * run `make generate`
 * commit any changes
 
