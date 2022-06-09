@@ -1,4 +1,4 @@
-The `release/v1.14` maintenance branch is substantially behind [the current release process][Release Process].
+The `release/v1.14` maintenance branch is substantially behind [the current release process](https://github.com/emissary-ingress/emissary/wiki/Release-Process).
 
 Here's the skinny of what you have to do for 1.14.z:
 
