@@ -14,7 +14,7 @@ Because of the shared Helm chart, Emissary 1.14 and Edge Stack 1.14 releases nee
 * edit `docs/yaml/versions.yml` (`version`, no `-rc.N`)
 * run `make generate`
 * commit any changes
-* Push the changes, file a PR. Some of the CI jobs for the PR are expected to fail (in particular: test-chart)
+* Push the changes, file a PR. It is expected that at this point the `oss-dev-chart` CI job will fail.
 
 ## Promote Emissary to RC
 
