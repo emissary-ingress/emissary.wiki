@@ -3,8 +3,8 @@ The `release/v1.14` maintenance branch is substantially behind [the current rele
 Here's the skinny of what you have to do for 1.14.z:
 
 The "prep" steps to create the Emissary 1.14 release:
-* edit `charts/ambassador/CHANGELOG.md` (no `-rc.N`)
 * edit `charts/ambassador/README.md` (`image.tag` in variables table, no `-rc.N`)
+* edit `charts/ambassador/CHANGELOG.md` (WITH `-rc.N`)
 * edit `charts/ambassador/Chart.yaml` (`version`, `appVersion`, and `ossVersion`, WITH `-rc.N`)
 * edit `charts/ambassador/values.yaml` (`image.ossTag` and `image.aesTag`, WITH `-rc.N`)
 * edit `docs/yaml/versions.yml` (`version`, WITH `-rc.N`)
