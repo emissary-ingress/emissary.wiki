@@ -31,7 +31,13 @@ Because of the shared Helm chart, Emissary 1.14 and Edge Stack 1.14 releases nee
 * Push the changes, file a PR. Some of the CI jobs for the PR are expected to fail (in particular: test-chart)
 * wait for CircleCI to promote the image to an RC.
 
-TODO: there's more
+## Finalize the Emissary RC
+
+* now that an Edge Stack RC image has been pushed, go restart Emissary's failing `oss-dev-chart` CI job.
+
+# Smoke testing
+
+TODO
 
 # GA
 
