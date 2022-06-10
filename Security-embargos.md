@@ -1,3 +1,4 @@
+# Making formerly embergoed things public
 ```bash
 #!/bin/bash
 
