@@ -52,8 +52,8 @@ The release engineer must have access to push branches and tags to emissary.git.
 5. Wait for the `job-promote-to-passed / build` GitHub Action to pass on the commit that you pushed.  You do not need to wait for any of the tests to pass (if your changes were anything but trivial, then you probably should wait for the tests to pass, but if they're anything but trivial really you should have PRed them separately in order to subject them to code-review, rather than sneaking them in directly on the `rel/vX.Y.Z` branch).
 6. Create and push Git tags for both Emissary itself and for the chart:
    ```shell
-   version=2.2.0-rc.3
-   chart_version=7.3.0-rc.3
+   version=3.1.0-rc.0
+   chart_version=8.1.0-rc.0
    git tag --annotate --message="Emissary ${version} release candidate" "v${version}"
    git tag --annotate --message="Emissary Helm chart ${chart_version} release candidate for Emissary ${version}" "chart/v${chart_version}"
    git push origin "v${version}" "chart/v${chart_version}"
@@ -66,14 +66,14 @@ Not included in this checklist is smoke-testing, getting the go-ahead from leade
 
 1. On a commit that was previously tagged/promoted to an RC (see above), create and push GA Emissary and chart Git tags:
    ```shell
-   version=2.2.0
-   chart_version=7.3.0
+   version=3.1.0
+   chart_version=8.1.0
    git tag --annotate --message="Emissary ${version} GA release" "v${version}"
    git tag --annotate --message="Emissary Helm chart ${chart_version} GA release for Emissary ${version}" "chart/v${chart_version}"
    git push origin "v${version}" "chart/v${chart_version}"
    ```
 2. This will kick off 2 CI workflows: `promote-ga` and `publish-chart`.  Both workflows should post in #team-run on datawire.slack.com when they're done, so that folks know that the release is complete.  Or, if the jobs fail, then they'll post saying that they failed.
-3. Because our automation is bad, it's necessary for you to manually run `./releng/release-mirror-images --ga-version=2.2.0`.  CI should eventually be taught to do this.
+3. Because our automation is bad, it's necessary for you to manually run `./releng/release-mirror-images --ga-version=3.1.0`.  CI should eventually be taught to do this.
 4. You probably have a getambassador.io.git docs PR that you need to go merge.
 5. Merge the "[vX.Y.Z] Release PR"; if you lolly-gag on merging this, people on datawire-oss.slack.com will start complaining that the changelog on `master` doesn't have the most recent release.
 6. (If the release PR is in to a `release/vX.Y` branch instead of `master`) Merging the release PR will cause CI to automatically file a repatriation PR merging the `release/vX.Y` branch in to the vX.(Y+1) branch.  Get that PR merged.  Likewise, if you lolly-gag with merging this, people on datawire-oss.slack.com will start complaining that the changelog on `master` doesn't have the most recent release.
