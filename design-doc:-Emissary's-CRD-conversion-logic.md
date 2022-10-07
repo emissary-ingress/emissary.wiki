@@ -27,7 +27,7 @@ Kubernetes resources:
    
  - For annotations, Emissary does have to handle multiple versions.
    The "watcher" part of Emissary constructs a snapshot that it passes
-   to the rest of the system; this watcher also converts the resources
+   to the rest of the system; this watcher also [converts the resources in the snapshot][`annotations.go`]
    to the latest version, so that the main part of the Emissary code
    only needs to worry about one version.
    
@@ -195,5 +195,6 @@ more complicated, and I don't really see the point.
 
 [Notion doc]: https://www.notion.so/datawire/Edgissary-s-CRD-conversion-logic-92711e61e8974577b3ab470b24782505
 [PR #4055]: https://github.com/emissary-ingress/emissary/pull/4055
+[`annotations.go`]: https://github.com/emissary-ingress/emissary/blob/7ae1939286687548f9fe97d3aa016413b4e9bbf4/pkg/snapshot/v1/annotations.go
 [`borrowed_webhook.go`]: https://github.com/emissary-ingress/emissary/blob/7ae1939286687548f9fe97d3aa016413b4e9bbf4/pkg/kates/internal/borrowed_webhook.go
 [`generate.mk`]: https://github.com/emissary-ingress/emissary/blob/7ae1939286687548f9fe97d3aa016413b4e9bbf4/build-aux/generate.mk
