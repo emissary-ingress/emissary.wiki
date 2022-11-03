@@ -75,8 +75,7 @@ Not included in this checklist is smoke-testing, getting the go-ahead from leade
 2. This will kick off 2 CI workflows: `promote-ga` and `publish-chart`.  Both workflows should post in #team-run on datawire.slack.com when they're done, so that folks know that the release is complete.  Or, if the jobs fail, then they'll post saying that they failed.
 3. Because our automation is bad, it's necessary for you to manually run `./releng/release-mirror-images --ga-version=2.2.0`.  CI should eventually be taught to do this.
 4. You probably have a getambassador.io.git docs PR that you need to go merge.
-5. Merge the "[vX.Y.Z] Release PR"; if you lolly-gag on merging this, people on datawire-oss.slack.com will start complaining that the changelog on `master` doesn't have the most recent release.
-6. (If the release PR is in to a `release/vX.Y` branch instead of `master`) Merging the release PR will cause CI to automatically file a repatriation PR merging the `release/vX.Y` branch in to the vX.(Y+1) branch.  Get that PR merged.  Likewise, if you lolly-gag with merging this, people on datawire-oss.slack.com will start complaining that the changelog on `master` doesn't have the most recent release.
+5. Merge the "[vX.Y.Z] Release PR".
 
 ## Chart without Emissary
 
