@@ -12,3 +12,7 @@ At present, this wiki mostly holds information of use to the maintainers: releas
 ## Proposals
 
 - [[A Modest CI Proposal|Making-Community-CI-Work]]
+
+## Other Information
+
+- The structure of Emissary's [[CRD conversion webhook logic|design-doc:-Emissary's-CRD-conversion-logic]]
