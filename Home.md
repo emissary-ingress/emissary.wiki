@@ -6,7 +6,8 @@ At present, this wiki mostly holds information of use to the maintainers: releas
 
 ## Release Processes
 
-- [[3.y.z releases|Release-Process-(3.y.z)]]
+- [[Emissary version 3 releases|Release-Process-(3.y.z)]]
+- Emissary versions 1 and 2 are end-of-life and will not be further supported.
 
 ## Proposals
 
